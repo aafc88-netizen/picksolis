@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PickSolis | Séjours pickleball en Europe et aux États-Unis</title>
+<meta name="description" content="PickSolis organise des séjours pickleball en France, en Europe (4★ minimum) et, sur demande, aux États-Unis, pour les particuliers, clubs et entreprises. Pickleball trips in Europe and the USA.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1630;--navy2:#12244a;--gold:#e8a93a;--goldl:#f6c766;--paper:#fbfaf7;--mute:#44506a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 1.0625rem/1.65 Jost,system-ui,sans-serif;color:var(--navy);background:var(--paper)}
+html[lang=fr] .en,html[lang=en] .fr{display:none}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;gap:24px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand img{display:block;height:60px;width:auto}
+nav{display:flex;gap:22px;margin-left:auto;align-items:center;flex-wrap:wrap;font-size:.95rem}
+.menu{list-style:none;margin:0;padding:0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.menu>li{position:relative}
+.menu a,.menu button{color:#dfe5f2;text-decoration:none}
+.menu a:hover,.menu button:hover{color:var(--goldl)}
+.sub>button{background:none;border:0;font:inherit;cursor:pointer;padding:0}
+.sub>button::after{content:"";display:inline-block;margin-left:7px;border:4px solid transparent;border-top-color:currentColor;transform:translateY(2px)}
+.sub>ul{display:none;position:absolute;top:100%;left:-14px;min-width:230px;background:var(--navy2);border-top:2px solid var(--gold);list-style:none;margin:0;padding:8px 0;z-index:20}
+.sub.open>ul{display:block}
+@media(hover:hover){.sub:hover>ul{display:block}}
+.sub>ul a{display:block;padding:8px 18px;white-space:nowrap}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:13px 26px;text-decoration:none;font-weight:500;border-radius:2px}
+.btn:hover{background:var(--goldl)}
+.btn.sm{padding:8px 18px}
+.btn.ghost{background:none;color:#fff;border:1px solid var(--gold);margin-left:12px}
+.btn.ghost:hover{background:#ffffff14}
+button.lang{background:none;border:1px solid var(--gold);color:var(--goldl);padding:4px 12px;border-radius:2px;font:inherit;cursor:pointer}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:36px 0 210px}
+.hero .wrap{position:relative;z-index:2}
+.hero h2{color:#fff;font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 22px}
+.hero .col h3{color:#fff}
+.hero .col p{color:#cfd8ea}
+.hb{margin-top:44px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sun{position:absolute;right:6vw;bottom:26px;width:min(30vw,300px);aspect-ratio:2/1;border-radius:999px 999px 0 0;background:linear-gradient(var(--goldl),var(--gold));z-index:1}
+.waves{position:absolute;left:0;bottom:0;width:100%;height:64px;z-index:3;display:block}
+section{padding:60px 0}
+section.alt{background:#fff}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:24px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr)}
+.col{padding:0 28px;border-left:2px solid var(--gold)}
+.col:first-child{padding-left:0;border-left:0}
+.col h3{font-size:1.7rem;margin-bottom:8px}
+.col p{margin:0;color:var(--mute)}
+.lead{max-width:62ch;color:var(--mute);margin:0 0 24px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+ol.steps li{counter-increment:s;border-top:2px solid var(--gold);padding-top:12px;color:var(--mute)}
+ol.steps li::before{content:counter(s);display:block;font:600 2rem/1 "Cormorant Garamond",Georgia,serif;color:var(--navy);margin-bottom:6px}
+ul.ctrys{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}
+ul.ctrys li{border-top:1px solid #cdd3df;padding:14px 0;font:600 1.5rem "Cormorant Garamond",Georgia,serif}
+.dark{background:var(--navy2);color:#fff}
+.dark p{max-width:62ch;color:#dfe5f2;margin:0 0 14px;border-left:2px solid var(--gold);padding-left:18px}
+.txt p{max-width:62ch;margin:0 0 14px;color:var(--mute)}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.item{border-top:2px solid var(--gold);padding-top:16px}
+.item img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#e9ebf0}
+.item h3{font-size:1.7rem;margin:16px 0 6px}
+.item p{margin:0;color:var(--mute)}
+.contact{background:var(--navy);color:#fff}
+.contact p{max-width:56ch;color:#cfd8ea;margin:0 0 26px}
+footer{background:var(--navy);color:#aab5cf;font-size:.9rem;padding:0 0 40px}
+footer .wrap{border-top:1px solid #2a3a63;padding-top:24px}
+footer p{margin:0 0 8px;max-width:80ch}
+.hero h1{font-size:clamp(1.1rem,3.3vw,2.4rem);white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.tile{position:relative;min-height:190px;display:flex;align-items:flex-end;border-radius:2px;overflow:hidden;background:linear-gradient(160deg,#1b3470,#0c1a3d)}
+.tile i{position:absolute;inset:0;background-size:cover;background-position:center}
+.tile span{position:relative;width:100%;padding:28px 16px 14px;background:linear-gradient(transparent,#0a1630ec)}
+.tile b{display:block;font:600 1.6rem "Cormorant Garamond",Georgia,serif;color:#fff}
+.tile small{font-size:.95rem;color:#dfe5f2}
+.who{padding:24px 0;background:#fff;border-bottom:1px solid #e3e6ee}
+.who .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn.line{background:none;border:1px solid var(--navy);color:var(--navy)}
+.btn.line:hover{background:var(--navy);color:#fff}
+.dest{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.map{width:100%;height:auto;max-width:480px}
+.map .bg{fill:#dfe3ec;stroke:#fff;stroke-width:.6}
+.map a path{fill:var(--gold);stroke:#fff;stroke-width:.8;cursor:pointer}
+.map a:hover path,.map a:focus path{fill:var(--goldl)}
+.dest ul.ctrys{grid-template-columns:1fr;margin:0}
+.dest ul.ctrys li{display:flex;justify-content:space-between;align-items:baseline}
+.soon{font:400 .85rem Jost,system-ui,sans-serif;letter-spacing:.04em;color:var(--mute)}
+.qf{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:720px}
+.qf label,.nl label{display:block;font-size:.9rem;color:#cfd8ea}
+.qf input,.qf select,.nl input[type=email]{display:block;width:100%;margin-top:4px;padding:10px 12px;font:inherit;background:var(--navy2);color:#fff;border:1px solid #3a4c7c;border-radius:2px}
+.w2{grid-column:1/-1}
+.chk{display:flex;gap:10px;align-items:flex-start}
+.chk input{width:auto;margin-top:5px}
+.nl{margin-top:44px;max-width:720px;border-top:1px solid #2a3a63;padding-top:28px;display:grid;gap:12px}
+.nl h3{font-size:1.5rem}
+.contact .nl p,.contact .qf+p{margin:0}
+.trust{background:#fff;border-top:3px solid var(--gold);padding:22px 0;color:var(--mute);font-size:.95rem}
+.trust p{margin:0}
+.ct{list-style:none;margin:44px 0 0;padding:28px 0 0;border-top:1px solid #2a3a63;display:grid;gap:14px;max-width:720px}
+.ct li{display:flex;align-items:center;gap:16px;color:#cfd8ea}
+.ct a{color:inherit;text-decoration:none}
+.ct a:hover{text-decoration:underline}
+.ic,.soc a{display:grid;place-items:center;flex:none;color:var(--goldl)}
+.ic{width:44px;height:44px;border-radius:10px;background:#1d2f57}
+.ic svg,.soc svg,.wa svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.soc{display:flex;gap:12px;margin-top:22px}
+.soc a{width:52px;height:52px;border-radius:12px;background:#24385f;color:#fff}
+.soc a:hover{background:var(--gold);color:var(--navy)}
+.wa{display:inline-flex;align-items:center;gap:12px;background:#75d076;color:var(--navy);padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:500;margin-top:24px}
+.wa:hover{background:#8be08c}
+@media(max-width:900px){
+ol.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero h1{white-space:normal;font-size:1.7rem}}
+@media(max-width:760px){
+.cols,.items,ul.ctrys,ol.steps,.tiles,.dest,.qf{grid-template-columns:1fr;gap:24px}
+.col,.col:first-child{padding:0 0 0 18px;border-left:2px solid var(--gold)}
+nav{margin-left:0;width:100%}
+.menu{width:100%;gap:14px}
+.sub>ul{position:static;background:none;border:0;padding:4px 0 0 14px;min-width:0}
+.hero{padding-bottom:150px}
+.sun{width:50vw}
+.btn.ghost{margin:12px 0 0}
+section{padding:48px 0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M22 6l-10 7L2 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/><path d="M9 9.5c.5 2 2.5 4 5 5l1.3-1.3-2-1-1 .7c-.7-.4-1.4-1.100-1.8-1.800l.7-1-1-2z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+</svg>
+<header>
+<div class="wrap">
+<a class="brand" href="#top"><img src="logo.png" alt="PickSolis, Pickleball · Travel · Wellness" width="1000" height="339"></a>
+<nav aria-label="Navigation">
+<ul class="menu">
+<li class="sub"><button type="button" aria-expanded="false"><span class="fr">Séjours</span><span class="en">Trips</span></button>
+<ul>
+<li><a href="#france">France</a></li>
+<li><a href="#espagne"><span class="fr">Espagne</span><span class="en">Spain</span></a></li>
+<li><a href="#portugal">Portugal</a></li>
+<li><a href="#italie"><span class="fr">Italie</span><span class="en">Italy</span></a></li>
+<li><a href="#angleterre"><span class="fr">Angleterre</span><span class="en">England</span></a></li>
+<li><a href="#etats-unis"><span class="fr">États-Unis</span><span class="en">USA</span></a></li>
+<li><a href="#sejours"><span class="fr">Toutes les destinations</span><span class="en">All destinations</span></a></li>
+</ul></li>
+<li><a href="#entreprises"><span class="fr">Entreprises</span><span class="en">Companies</span></a></li>
+<li><a href="#aventures"><span class="fr">Aventures</span><span class="en">Adventures</span></a></li>
+<li><a href="#surmesure"><span class="fr">Sur mesure</span><span class="en">Tailor-made</span></a></li>
+<li class="sub"><button type="button" aria-expanded="false"><span class="fr">À propos de nous</span><span class="en">About us</span></button>
+<ul>
+<li><a href="#apropos"><span class="fr">Qui sommes-nous</span><span class="en">Who we are</span></a></li>
+<li><a href="#engagement"><span class="fr">Engagement pour les enfants</span><span class="en">Commitment to children</span></a></li>
+<li><a href="#goodies">Goodies</a></li>
+</ul></li>
+</ul>
+<a class="btn sm" href="#devis"><span class="fr">Devis</span><span class="en">Quote</span></a>
+<button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="sun" aria-hidden="true"></div>
+<svg class="waves" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34Q150 12 300 34T600 34T900 34T1200 34V64H0Z" fill="#fbfaf7"/><path d="M0 34Q150 12 300 34T600 34T900 34T1200 34" fill="none" stroke="#e8a93a" stroke-width="2"/></svg>
+<div class="wrap">
+<h1><span class="fr">PickSolis, séjours pickleball en Europe et aux États-Unis</span><span class="en">PickSolis, pickleball trips in Europe and the USA</span></h1>
+<div class="tiles">
+<div class="tile"><i style="background-image:url(jeu.jpg)"></i><span><b><span class="fr">Jouer</span><span class="en">Play</span></b><small><span class="fr">Stages et tournois</span><span class="en">Clinics and tournaments</span></small></span></div>
+<div class="tile"><i style="background-image:url(spa.jpg)"></i><span><b><span class="fr">Se détendre</span><span class="en">Unwind</span></b><small><span class="fr">Spa et sauna</span><span class="en">Spa and sauna</span></small></span></div>
+<div class="tile"><i style="background-image:url(cuisine.jpg)"></i><span><b><span class="fr">Découvrir</span><span class="en">Discover</span></b><small><span class="fr">Culture et cuisine locales</span><span class="en">Local culture and cuisine</span></small></span></div>
+</div>
+</div>
+</div>
+
+<section class="who">
+<div class="wrap"><strong><span class="fr">Je suis</span><span class="en">I am</span></strong>
+<a class="btn line" href="#devis" data-p="Particulier / Individual"><span class="fr">un particulier</span><span class="en">an individual</span></a>
+<a class="btn line" href="#devis" data-p="Club"><span class="fr">un club</span><span class="en">a club</span></a>
+<a class="btn line" href="#devis" data-p="Entreprise / Company"><span class="fr">une entreprise</span><span class="en">a company</span></a>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2><span class="fr">Comment ça marche</span><span class="en">How it works</span></h2>
+<ol class="steps">
+<li><span class="fr">Vous décrivez votre projet&nbsp;: destination, dates, niveau, nombre de personnes.</span><span class="en">You describe your project: destination, dates, level, number of people.</span></li>
+<li><span class="fr">Nous vous envoyons une proposition de séjour.</span><span class="en">We send you a proposed stay.</span></li>
+<li><span class="fr">La Fabrique d’aventures, agence de voyages, confirme et vend le séjour.</span><span class="en">La Fabrique d’aventures, a travel agency, confirms and sells the stay.</span></li>
+<li><span class="fr">Vous jouez, vous vous détendez, vous découvrez.</span><span class="en">You play, unwind and discover.</span></li>
+</ol>
+</div>
+</section>
+
+<section id="sejours" class="alt">
+<div class="wrap">
+<h2><span class="fr">Séjours par destination</span><span class="en">Trips by destination</span></h2>
+<p class="lead"><span class="fr">Les premiers séjours sont en préparation, pays par pays.</span><span class="en">The first stays are being prepared, country by country.</span></p>
+<p class="lead"><span class="fr">Aux États-Unis, PickSolis organise, sur demande, des séjours pour les joueurs, clubs et entreprises françaises et européennes.</span><span class="en">In the USA, PickSolis arranges stays on request for French and European players, clubs and companies.</span></p>
+<div class="dest">
+<svg class="map" viewBox="0 0 460 440" role="group" aria-label="Carte de l’Europe"><path class="bg" d="M412,93L393,97L380,97L381,89L394,81L405,82L410,84L410,89ZM459,48L470,50L473,54L477,50L488,52L492,60L491,65L501,74L506,76L506,79L514,80L518,84L515,89L507,91L505,93L510,98L516,108L507,112L505,117L507,125L502,125L493,129L489,125L485,129L481,128L472,130L459,129L448,130L440,132L435,138L430,140L428,132L423,125L429,120L427,113L423,107L421,99L431,97L441,88L441,78L448,70L445,62L450,58ZM421,99L423,107L427,113L429,120L423,125L428,132L430,140L438,154L438,159L433,162L426,179L430,186L427,186L415,181L408,185L402,184L396,189L389,183L385,187L384,186L377,178L369,178L367,172L359,171L358,176L351,173L351,168L343,167L337,162L331,151L332,145L328,136L324,129L326,124L323,116L330,110L345,100L358,92L368,94L370,98L380,97L393,97L412,93L417,94ZM365,213L365,220L358,221L361,224L358,236L356,239L346,241L340,246L330,245L312,242L309,235L297,239L296,243L288,240L282,240L276,237L278,232L278,229L281,228L287,233L289,228L300,229L308,225L314,225L318,229L319,226L316,214L320,212L324,203L333,208L339,200L343,199L353,203L358,202L364,204L363,207ZM424,198L432,202L433,207L427,212L423,224L418,238L409,243L401,243L392,249L388,252L378,250L367,244L363,242L360,236L358,236L361,224L358,221L365,220L365,213L372,216L376,218L386,214L386,211L391,209L396,206L398,207L403,204L405,199L409,197L422,201ZM478,191L480,187L487,184L497,187L502,186L508,189L509,196L514,197L518,204L523,207L523,210L526,211L523,213L516,215L514,213L512,215L514,217L512,224L511,230L509,233L504,226L504,218L501,211L492,202L486,196L481,191ZM509,233L515,235L520,230L526,232L528,236L523,241L519,241L521,263L513,263L502,259L489,266L484,272L465,276L455,275L450,277L445,271L442,268L444,264L441,263L438,268L429,264L427,257L419,254L417,248L409,243L418,238L423,224L427,212L433,207L438,202L445,202L453,201L459,204L463,200L471,197L473,192L478,191L481,191L486,196L492,202L501,211L504,218L504,226ZM445,62L448,70L441,78L441,88L431,97L421,99L417,94L412,93L410,89L410,84L405,82L394,81L389,66L400,59L416,57L426,53L428,56L433,56ZM444,28L450,31L453,39L459,48L450,58L445,62L433,56L428,56L426,53L416,57L400,59L389,66L387,53L390,41L398,33L408,45L416,43L415,29L422,24L427,25L437,30ZM442,-9L444,-6L440,6L447,21L444,28L437,30L427,25L422,24L415,29L414,18L411,21L404,16L401,6L411,-2L422,-7L432,-6ZM323,116L326,124L324,129L328,136L332,145L331,151L337,162L332,164L329,163L326,166L319,170L315,175L307,179L309,184L311,192L317,196L324,203L320,212L316,214L319,226L318,229L314,225L308,225L300,229L289,228L287,233L281,228L278,229L265,224L262,228L252,228L254,215L259,203L243,199L237,195L238,187L236,183L238,171L236,152L243,152L246,145L249,129L247,123L249,119L258,118L260,122L267,113L264,107L264,96L272,99L278,96L279,103L289,107L289,113L300,109L306,104L318,110ZM445,271L450,277L455,275L465,276L484,272L489,266L502,259L513,263L521,263L516,272L515,285L522,294L510,294L498,303L500,312L489,316L478,312L468,319L459,321L455,309L448,305L449,302L448,300L449,294L453,288L445,281L443,275ZM528,417L527,423L507,429L506,426L488,427L489,418L498,423L509,419L520,418L521,421ZM459,321L468,319L478,312L489,316L500,312L498,303L506,306L504,318L502,321L493,322L486,322L471,330L482,338L476,342L469,344L460,336L458,341L463,351L471,358L467,362L476,369L484,373L487,383L473,381L479,389L470,393L478,407L469,409L456,404L448,390L443,379L437,372L428,363L426,358L431,348L431,342L435,339L434,334L443,331L447,326L455,325L456,322ZM498,303L510,294L522,294L525,300L538,303L537,308L521,313L517,320L508,332L502,325L502,321L504,318L506,306ZM434,334L435,339L431,342L431,348L426,358L424,357L423,353L414,348L412,340L411,328L412,322L410,319L408,314L412,304L414,307L417,305L420,310L424,311L426,317L425,323L428,331ZM363,242L367,244L378,250L388,252L392,249L396,255L401,260L397,267L391,264L382,265L371,264L365,265L363,269L358,265L356,273L363,281L367,286L373,292L379,295L385,302L397,307L396,310L383,305L375,300L362,296L350,284L353,282L346,275L345,269L337,267L334,275L330,270L329,263L330,263L339,263L341,260L345,262L350,262L349,257L354,255L354,248ZM278,229L278,232L276,237L282,240L288,240L287,248L282,251L273,249L270,256L264,257L262,254L255,260L249,261L244,257L240,249L234,252L234,243L243,234L243,229L249,231L252,228L262,228L265,224ZM236,183L238,187L237,195L234,195L231,193L233,183ZM238,171L236,183L233,183L231,193L222,185L216,186L208,177L203,170L198,169L197,163L206,160L214,162L225,158L231,166ZM247,123L249,129L246,145L243,152L236,152L238,171L231,166L225,158L214,162L206,160L212,155L223,129L238,122ZM109,102L108,115L97,130L76,136L61,130L74,114L73,95L90,84L99,77L99,87L95,96L102,97ZM278,96L272,99L264,96L260,86L259,68L261,63L264,58L272,56L276,51L283,46L283,55L281,61L282,66L287,69L285,76L282,74L275,87ZM302,75L306,83L301,98L289,89L288,81ZM330,245L340,246L346,241L356,239L358,236L360,236L363,242L354,248L354,255L349,257L350,262L345,262L341,260L339,263L330,263L332,261L329,254ZM427,186L425,191L424,198L422,201L409,197L405,199L403,204L398,207L396,206L391,209L386,211L386,214L376,218L372,216L365,213L363,207L364,204L365,200L370,200L374,198L374,196L376,195L376,191L379,189L380,186L384,186L385,187L389,183L396,189L402,184L408,185L415,181ZM337,162L343,167L351,168L351,173L358,176L359,171L367,172L369,178L377,178L384,186L380,186L379,189L376,191L376,195L374,196L374,198L370,200L365,200L364,204L358,202L353,203L343,199L339,200L333,208L324,203L317,196L311,192L309,184L307,179L315,175L319,170L326,166L329,163L332,164ZM397,307L385,302L379,295L373,292L367,286L363,281L356,273L358,265L363,269L365,265L371,264L382,265L391,264L397,267L402,266L400,275L407,281L406,289L403,290L401,292L398,297ZM448,305L455,309L459,321L456,322L455,325L447,326L443,331L434,334L428,331L425,323L426,317L427,317L427,313L435,309L437,308L442,306ZM392,249L401,243L409,243L417,248L419,254L427,257L429,264L438,268L441,263L444,264L442,268L445,271L443,275L445,281L453,288L449,294L448,300L449,302L448,305L442,306L437,308L437,307L438,304L439,300L437,300L434,298L432,297L429,295L427,294L424,292L422,293L422,299L419,301L419,299L414,296L409,295L407,293L403,290L406,289L407,281L400,275L402,266L397,267L401,260L396,255ZM417,305L414,307L412,304L408,314L410,319L407,318L402,313L396,310L397,307L398,297L401,292L403,290L407,293L409,295L414,296L419,299L419,301ZM426,317L424,311L420,310L417,305L419,301L422,299L422,293L424,292L427,294L429,295L432,297L434,298L437,300L439,300L438,304L437,307L437,308L435,309L427,313L427,317Z"/><a href="#france"><title>France</title><path d="M237,195L243,199L259,203L254,215L252,228L249,231L243,229L243,234L234,243L234,252L240,249L244,257L243,262L247,269L243,274L246,288L253,290L251,298L239,308L214,302L194,307L192,318L177,319L163,309L157,313L134,302L130,295L138,285L145,250L134,230L127,219L110,210L111,197L126,195L145,203L144,182L154,191L182,180L187,166L197,163L198,169L203,170L208,177L216,186L222,185L231,193L234,195ZM268,317L277,310L279,325L275,339L269,336L266,324Z"/></a><a href="#espagne"><title>Espagne</title><path d="M36,394L36,388L43,383L46,378L42,372L48,361L45,349L51,349L53,341L56,339L59,325L66,321L64,312L56,310L54,312L46,310L44,301L39,302L33,305L36,293L33,284L53,276L68,282L85,285L99,290L109,291L130,295L134,302L157,313L163,309L177,319L192,318L192,328L179,339L161,341L159,347L150,356L143,370L147,381L139,388L134,400L123,402L111,415L93,412L79,410L69,415L62,420L55,418L51,411L49,400Z"/></a><a href="#portugal"><title>Portugal</title><path d="M33,305L39,302L44,301L46,310L54,312L56,310L64,312L66,321L59,325L56,339L53,341L51,349L45,349L48,361L42,372L46,378L43,383L36,388L36,394L30,398L23,394L15,394L20,381L21,370L16,367L14,359L17,348L24,343L27,336L32,326L33,318L32,312Z"/></a><a href="#italie"><title>Italie</title><path d="M288,240L296,243L297,239L309,235L312,242L330,245L329,254L332,261L322,259L313,266L314,275L313,280L317,289L330,297L338,312L353,325L364,324L367,327L364,331L377,336L387,340L400,348L402,351L400,358L392,351L379,349L375,361L386,367L385,377L379,378L374,394L368,396L367,391L369,381L372,377L365,367L360,358L354,357L350,349L341,347L334,340L324,340L313,332L301,321L291,311L287,293L280,292L270,286L264,288L256,297L251,298L253,290L246,288L243,274L247,269L243,262L244,257L249,261L255,260L262,254L264,257L270,256L273,249L282,251L287,248ZM354,393L365,391L361,406L364,411L362,420L350,415L342,413L322,405L323,396L340,397ZM268,348L275,342L283,355L282,379L275,378L270,384L264,379L264,357L261,347Z"/></a><a href="#angleterre"><title>Angleterre</title><path d="M109,102L102,97L95,96L99,87L99,77L108,78L117,91ZM140,116L140,116L143,106L138,94L138,94L126,89L124,83L129,76L127,71L120,78L122,61L119,51L126,33L136,20L143,22L154,23L141,41L152,40L162,41L158,55L146,70L157,73L157,75L164,97L170,101L175,122L177,129L190,134L188,145L182,150L185,159L174,168L159,166L140,168L135,164L126,171L116,168L107,173L102,169L121,153L132,151L131,150L115,145L113,137L125,134L121,123L125,112Z"/></a></svg>
+<ul class="ctrys">
+<li id="france"><span>France</span><small class="soon"><span class="fr">Bientôt</span><span class="en">Soon</span></small></li>
+<li id="espagne"><span><span class="fr">Espagne</span><span class="en">Spain</span></span><small class="soon"><span class="fr">Bientôt</span><span class="en">Soon</span></small></li>
+<li id="portugal"><span>Portugal</span><small class="soon"><span class="fr">Bientôt</span><span class="en">Soon</span></small></li>
+<li id="italie"><span><span class="fr">Italie</span><span class="en">Italy</span></span><small class="soon"><span class="fr">Bientôt</span><span class="en">Soon</span></small></li>
+<li id="angleterre"><span><span class="fr">Angleterre</span><span class="en">England</span></span><small class="soon"><span class="fr">Bientôt</span><span class="en">Soon</span></small></li>
+<li id="etats-unis"><span><span class="fr">États-Unis</span><span class="en">USA</span></span><small class="soon"><span class="fr">Sur demande</span><span class="en">On request</span></small></li>
+<li><span><span class="fr">D’autres pays à venir</span><span class="en">More countries to come</span></span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="accompagnants" class="dark">
+<div class="wrap">
+<h2><span class="fr">Un programme pour ceux qui ne jouent pas</span><span class="en">A programme for those who don’t play</span></h2>
+<p><span class="fr">Chaque séjour prévoit des journées sans pickleball&nbsp;: spa, sauna, visites et repas à la découverte de la région.</span><span class="en">Each stay includes days without pickleball: spa, sauna, visits and meals to discover the region.</span></p>
+<p><span class="fr">Venez en couple, en famille ou entre amis, sans que personne ait à renoncer à son séjour.</span><span class="en">Come as a couple, as a family or with friends, without anyone having to give up their own stay.</span></p>
+</div>
+</section>
+
+<section id="entreprises" class="txt">
+<div class="wrap">
+<h2><span class="fr">Entreprises</span><span class="en">Companies</span></h2>
+<p><span class="fr">Séminaires, séjours d’équipe et événements clients autour du pickleball, un sport facile à apprendre qui réunit des niveaux différents. Programme et devis sur demande.</span><span class="en">Seminars, team trips and client events built around pickleball, a sport that is easy to learn and brings different levels together. Programme and quote on request.</span></p>
+</div>
+</section>
+
+<section id="aventures" class="txt alt">
+<div class="wrap">
+<h2><span class="fr">Aventures</span><span class="en">Adventures</span></h2>
+<p><span class="fr">Des séjours qui associent le pickleball à une expérience de découverte (nature, mer ou montagne, selon la destination). Les programmes sont en préparation.</span><span class="en">Trips that combine pickleball with a discovery experience (nature, sea or mountains, depending on the destination). Programmes are in preparation.</span></p>
+</div>
+</section>
+
+<section id="surmesure" class="txt">
+<div class="wrap">
+<h2><span class="fr">Sur mesure</span><span class="en">Tailor-made</span></h2>
+<p><span class="fr">Destination, dates, niveau de jeu, taille du groupe, budget&nbsp;: indiquez-nous votre projet et nous construisons le séjour avec vous, en Europe comme aux États-Unis.</span><span class="en">Destination, dates, playing level, group size, budget: tell us about your project and we will build the trip with you, in Europe or in the USA.</span></p>
+</div>
+</section>
+
+<section id="apropos" class="txt alt">
+<div class="wrap">
+<h2><span class="fr">Qui sommes-nous</span><span class="en">Who we are</span></h2>
+<p><span class="fr">PickSolis a été fondé par Philippe Bru, après 41 ans de carrière internationale dont 31 à l’étranger, entre hôtellerie de luxe, négoce de vins fins et développement de franchises.</span><span class="en">PickSolis was founded by Philippe Bru, after a 41-year international career, 31 years of it abroad, in luxury hospitality, fine wine trading and franchise development.</span></p>
+<p><span class="fr">Les séjours sont vendus par La Fabrique d’aventures, agence de voyages à Balma (Haute-Garonne). PickSolis les présente et accompagne les clients dans leur choix.</span><span class="en">Stays are sold by La Fabrique d’aventures, a travel agency in Balma (Haute-Garonne, France). PickSolis presents them and helps guests choose.</span></p>
+</div>
+</section>
+
+<section id="engagement" class="txt">
+<div class="wrap">
+<h2><span class="fr">Engagement pour les enfants</span><span class="en">Commitment to children</span></h2>
+<p><span class="fr">À Hong Kong, Philippe Bru a fondé deux associations, Football for Life et Cooking for Life. À Toulouse, PickSolis souhaite développer des actions de sport pour des enfants. Les modalités seront précisées sur cette page.</span><span class="en">In Hong Kong, Philippe Bru founded two associations, Football for Life and Cooking for Life. In Toulouse, PickSolis aims to develop sports activities for children. The details will be published on this page.</span></p>
+</div>
+</section>
+
+<section id="goodies" class="alt">
+<div class="wrap">
+<h2>Goodies</h2>
+<p class="lead"><span class="fr">Une collection aux couleurs de PickSolis est en préparation&nbsp;: casquette, polo et sac de voyage, en bleu marine et or. Les visuels sont des maquettes&nbsp;; ces articles ne sont pas encore en vente.</span><span class="en">A PickSolis collection is in preparation: cap, polo and travel bag, in navy and gold. The visuals are mock-ups; these items are not yet on sale.</span></p>
+<div class="items">
+<div class="item"><img src="casquette.jpg" alt="Casquette bleu marine avec le logo PickSolis brodé en or" width="1376" height="768" loading="lazy"><h3><span class="fr">Casquette</span><span class="en">Cap</span></h3><p><span class="fr">Bleu marine, logo brodé or.</span><span class="en">Navy, gold embroidered logo.</span></p></div>
+<div class="item"><img src="polo.jpg" alt="Polo bleu marine avec le logo PickSolis brodé en or sur la poitrine" width="1376" height="768" loading="lazy"><h3>Polo</h3><p><span class="fr">Bleu marine, logo brodé or sur la poitrine.</span><span class="en">Navy, gold embroidered logo on the chest.</span></p></div>
+<div class="item"><img src="sac.jpg" alt="Sac de voyage en toile bleu marine et cuir avec le logo PickSolis en or" width="1200" height="896" loading="lazy"><h3><span class="fr">Sac de voyage</span><span class="en">Travel bag</span></h3><p><span class="fr">Toile bleu marine, finitions cuir, logo or.</span><span class="en">Navy canvas, leather trim, gold logo.</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="devis" class="contact">
+<div class="wrap">
+<h2><span class="fr">Demander un devis</span><span class="en">Request a quote</span></h2>
+<form class="qf" action="https://formspree.io/f/VOTRE_ID" method="POST">
+<label><span class="fr">Je suis</span><span class="en">I am</span><select id="f-profil" name="profil"><option>Particulier / Individual</option><option>Club</option><option>Entreprise / Company</option></select></label>
+<label>Destination<select name="destination"><option>France</option><option>Espagne / Spain</option><option>Portugal</option><option>Italie / Italy</option><option>Angleterre / England</option><option>États-Unis / USA</option><option>Autre / Other</option></select></label>
+<label><span class="fr">Dates souhaitées</span><span class="en">Preferred dates</span><input name="dates" type="text"></label>
+<label><span class="fr">Nombre de personnes</span><span class="en">Number of people</span><input name="personnes" type="number" min="1"></label>
+<label><span class="fr">Niveau de jeu</span><span class="en">Playing level</span><select name="niveau"><option>Débutant / Beginner</option><option>Intermédiaire / Intermediate</option><option>Avancé / Advanced</option><option>Je ne sais pas / Not sure</option></select></label>
+<label><span class="fr">Nom</span><span class="en">Name</span><input name="nom" type="text" required></label>
+<label class="w2">E-mail<input name="email" type="email" required></label>
+<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+<label class="chk w2"><input type="checkbox" name="consentement" required><span class="fr">J’accepte que PickSolis utilise ces informations pour répondre à ma demande.</span><span class="en">I agree that PickSolis may use this information to reply to my request.</span></label>
+<div class="w2"><button class="btn" type="submit"><span class="fr">Envoyer la demande</span><span class="en">Send request</span></button></div>
+</form>
+<form class="nl" action="https://formspree.io/f/VOTRE_ID" method="POST">
+<input type="hidden" name="_subject" value="Inscription : ouverture des séjours PickSolis">
+<h3><span class="fr">Être informé de l’ouverture</span><span class="en">Get notified at launch</span></h3>
+<label>E-mail<input name="email" type="email" required></label>
+<label class="chk"><input type="checkbox" name="consentement" required><span class="fr">J’accepte de recevoir un message à l’ouverture des séjours.</span><span class="en">I agree to receive a message when stays open.</span></label>
+<div><button class="btn" type="submit"><span class="fr">M’inscrire</span><span class="en">Sign up</span></button></div>
+</form>
+<ul class="ct">
+<li><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><a href="mailto:contact@exemple.com">contact@exemple.com</a></li>
+<li><span class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span>+33 [À COMPLÉTER]</span></li>
+<li><span class="ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><span>Toulouse, France</span></li>
+</ul>
+<a class="wa" href="https://wa.me/VOTRE_NUMERO" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-wa"/></svg><span class="fr">Envie d’échanger ? Écrivez-nous sur WhatsApp</span><span class="en">Want to talk? Message us on WhatsApp</span></a>
+<div class="soc">
+<a href="https://www.linkedin.com/in/philippebru/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-in"/></svg></a>
+<a href="https://www.facebook.com/VOTRE-PAGE" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+<a href="https://www.instagram.com/VOTRE-COMPTE" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a>
+</div>
+<p style="margin-top:28px;font-size:.9rem"><span class="fr">[À COMPLÉTER : identifiant du service de formulaires, e-mail, téléphone, numéro WhatsApp, liens Facebook et Instagram, et responsable du traitement des données]</span><span class="en">[TO COMPLETE: form service ID, e-mail, phone, WhatsApp number, Facebook and Instagram links, and data controller]</span></p>
+</div>
+</section>
+
+<div class="trust"><div class="wrap"><p><span class="fr">Séjours vendus par La Fabrique d’aventures, agence de voyages à Balma (Haute-Garonne).</span><span class="en">Stays sold by La Fabrique d’aventures, a travel agency in Balma (Haute-Garonne, France).</span></p></div></div>
+</main>
+
+<footer>
+<div class="wrap">
+<p><span class="fr">Éditeur du site&nbsp;: [À COMPLÉTER].</span><span class="en">Site publisher: [TO COMPLETE].</span></p>
+<p><span class="fr">Séjours vendus par La Fabrique d’aventures, Balma. Immatriculation Atout France n° [À COMPLÉTER]. Garantie financière&nbsp;: [À COMPLÉTER]. Assurance responsabilité civile professionnelle&nbsp;: [À COMPLÉTER].</span><span class="en">Stays sold by La Fabrique d’aventures, Balma. Atout France registration no. [TO COMPLETE]. Financial guarantee: [TO COMPLETE]. Professional liability insurance: [TO COMPLETE].</span></p>
+<p>© 2026 PickSolis</p>
+</div>
+</footer>
+
+<script>
+(function(){
+var d=document.documentElement,b=document.getElementById('lang');
+var T={fr:'PickSolis | Séjours pickleball en Europe et aux États-Unis',en:'PickSolis | Pickleball trips in Europe and the USA'};
+function set(l){d.lang=l;b.textContent=l==='fr'?'EN':'FR';b.setAttribute('aria-label',l==='fr'?'Switch to English':'Passer en français');document.title=T[l];}
+if(!/^fr/i.test(navigator.language||'fr')){set('en');}
+b.addEventListener('click',function(){set(d.lang==='fr'?'en':'fr');});
+var subs=document.querySelectorAll('.sub');
+function closeAll(except){subs.forEach(function(s){if(s!==except){s.classList.remove('open');s.firstElementChild.setAttribute('aria-expanded','false');}});}
+subs.forEach(function(s){
+var t=s.firstElementChild;
+t.addEventListener('click',function(e){e.stopPropagation();var o=!s.classList.contains('open');closeAll(s);s.classList.toggle('open',o);t.setAttribute('aria-expanded',o);});
+s.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){closeAll();});});
+});
+document.addEventListener('click',function(){closeAll();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();}});
+document.querySelectorAll('[data-p]').forEach(function(a){a.addEventListener('click',function(){var f=document.getElementById('f-profil');if(f){f.value=a.getAttribute('data-p');}});});
+})();
+</script>
+</body>
+</html>
