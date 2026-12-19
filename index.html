@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PickSolis | Séjours pickleball 4★ en France et en Europe</title>
+<meta name="description" content="PickSolis présente des séjours pickleball 4★ minimum en France et en Europe pour particuliers, clubs et entreprises : stages, tournois, spa et cuisine locale. Pickleball trips in France and Europe.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1630;--navy2:#12244a;--gold:#e8a93a;--goldl:#f6c766;--paper:#fbfaf7;--mute:#44506a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 1.0625rem/1.65 Jost,system-ui,sans-serif;color:var(--navy);background:var(--paper)}
+html[lang=fr] .en,html[lang=en] .fr{display:none}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;gap:24px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand img{display:block;height:60px;width:auto}
+nav{display:flex;gap:22px;margin-left:auto;align-items:center;flex-wrap:wrap;font-size:.95rem}
+.menu{list-style:none;margin:0;padding:0;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.menu>li{position:relative}
+.menu a,.menu button{color:#dfe5f2;text-decoration:none}
+.menu a:hover,.menu button:hover{color:var(--goldl)}
+.sub>button{background:none;border:0;font:inherit;cursor:pointer;padding:0}
+.sub>button::after{content:"";display:inline-block;margin-left:7px;border:4px solid transparent;border-top-color:currentColor;transform:translateY(2px)}
+.sub>ul{display:none;position:absolute;top:100%;left:-14px;min-width:230px;background:var(--navy2);border-top:2px solid var(--gold);list-style:none;margin:0;padding:8px 0;z-index:20}
+.sub.open>ul{display:block}
+@media(hover:hover){.sub:hover>ul{display:block}}
+.sub>ul a{display:block;padding:8px 18px;white-space:nowrap}
+.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:13px 26px;text-decoration:none;font-weight:500;border-radius:2px}
+.btn:hover{background:var(--goldl)}
+.btn.sm{padding:8px 18px}
+.btn.ghost{background:none;color:#fff;border:1px solid var(--gold);margin-left:12px}
+.btn.ghost:hover{background:#ffffff14}
+button.lang{background:none;border:1px solid var(--gold);color:var(--goldl);padding:4px 12px;border-radius:2px;font:inherit;cursor:pointer}
+.hero{background:var(--navy);position:relative;overflow:hidden;height:clamp(360px,68vh,720px)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sun{position:absolute;right:6vw;bottom:26px;width:min(34vw,340px);aspect-ratio:2/1;border-radius:999px 999px 0 0;background:linear-gradient(var(--goldl),var(--gold));z-index:1}
+.waves{position:absolute;left:0;bottom:0;width:100%;height:64px;z-index:3;display:block}
+section{padding:60px 0}
+section.alt{background:#fff}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:24px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr)}
+.col{padding:0 28px;border-left:2px solid var(--gold)}
+.col:first-child{padding-left:0;border-left:0}
+.col h3{font-size:1.7rem;margin-bottom:8px}
+.col p{margin:0;color:var(--mute)}
+.lead{max-width:62ch;color:var(--mute);margin:0 0 24px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:s}
+ol.steps li{counter-increment:s;border-top:2px solid var(--gold);padding-top:12px;color:var(--mute)}
+ol.steps li::before{content:counter(s);display:block;font:600 2rem/1 "Cormorant Garamond",Georgia,serif;color:var(--navy);margin-bottom:6px}
+ul.ctrys{list-style:none;margin:0 0 20px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px}
+ul.ctrys li{border-top:1px solid #cdd3df;padding:14px 0;font:600 1.5rem "Cormorant Garamond",Georgia,serif}
+.dark{background:var(--navy2);color:#fff}
+.dark p{max-width:62ch;color:#dfe5f2;margin:0 0 14px;border-left:2px solid var(--gold);padding-left:18px}
+.txt p{max-width:62ch;margin:0 0 14px;color:var(--mute)}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.item{border-top:2px solid var(--gold);padding-top:16px}
+.item img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#e9ebf0}
+.item h3{font-size:1.7rem;margin:16px 0 6px}
+.item p{margin:0;color:var(--mute)}
+.contact{background:var(--navy);color:#fff}
+.contact p{max-width:56ch;color:#cfd8ea;margin:0 0 26px}
+footer{background:var(--navy);color:#aab5cf;font-size:.9rem;padding:0 0 40px}
+footer .wrap{border-top:1px solid #2a3a63;padding-top:24px}
+footer p{margin:0 0 8px;max-width:80ch}
+@media(max-width:900px){
+ol.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+.cols,.items,ul.ctrys,ol.steps{grid-template-columns:1fr;gap:24px}
+.col,.col:first-child{padding:0 0 0 18px;border-left:2px solid var(--gold)}
+nav{margin-left:0;width:100%}
+.menu{width:100%;gap:14px}
+.sub>ul{position:static;background:none;border:0;padding:4px 0 0 14px;min-width:0}
+.hero{height:clamp(280px,52vh,460px)}
+.sun{width:50vw}
+.btn.ghost{margin:12px 0 0}
+section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="#top"><img src="logo.png" alt="PickSolis, Pickleball · Travel · Wellness" width="1000" height="339"></a>
+<nav aria-label="Navigation">
+<ul class="menu">
+<li class="sub"><button type="button" aria-expanded="false"><span class="fr">Séjours</span><span class="en">Trips</span></button>
+<ul>
+<li><a href="#france">France</a></li>
+<li><a href="#espagne"><span class="fr">Espagne</span><span class="en">Spain</span></a></li>
+<li><a href="#portugal">Portugal</a></li>
+<li><a href="#italie"><span class="fr">Italie</span><span class="en">Italy</span></a></li>
+<li><a href="#angleterre"><span class="fr">Angleterre</span><span class="en">England</span></a></li>
+<li><a href="#sejours"><span class="fr">Toutes les destinations</span><span class="en">All destinations</span></a></li>
+</ul></li>
+<li><a href="#entreprises"><span class="fr">Entreprises</span><span class="en">Companies</span></a></li>
+<li><a href="#aventures"><span class="fr">Aventures</span><span class="en">Adventures</span></a></li>
+<li><a href="#surmesure"><span class="fr">Sur mesure</span><span class="en">Tailor-made</span></a></li>
+<li class="sub"><button type="button" aria-expanded="false"><span class="fr">À propos de nous</span><span class="en">About us</span></button>
+<ul>
+<li><a href="#apropos"><span class="fr">Qui sommes-nous</span><span class="en">Who we are</span></a></li>
+<li><a href="#engagement"><span class="fr">Engagement pour les enfants</span><span class="en">Commitment to children</span></a></li>
+<li><a href="#goodies">Goodies</a></li>
+</ul></li>
+</ul>
+<a class="btn sm" href="#devis"><span class="fr">Devis</span><span class="en">Quote</span></a>
+<button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<h1 class="sr"><span class="fr">Séjours pickleball 4★ minimum, en France et en Europe</span><span class="en">Pickleball trips, 4★ and above, in France and across Europe</span></h1>
+<div class="sun" aria-hidden="true"></div>
+<video id="hv" autoplay muted loop playsinline preload="auto" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
+<svg class="waves" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34Q150 12 300 34T600 34T900 34T1200 34V64H0Z" fill="#fbfaf7"/><path d="M0 34Q150 12 300 34T600 34T900 34T1200 34" fill="none" stroke="#e8a93a" stroke-width="2"/></svg>
+</div>
+
+<section>
+<div class="wrap">
+<h2><span class="fr">Ce que propose PickSolis</span><span class="en">What PickSolis offers</span></h2>
+<div class="cols">
+<div class="col"><h3><span class="fr">Jouer</span><span class="en">Play</span></h3><p><span class="fr">Stages encadrés selon le niveau et accès à des tournois, dans des hôtels 4★ minimum.</span><span class="en">Coached clinics by level and access to tournaments, at hotels rated 4★ or above.</span></p></div>
+<div class="col"><h3><span class="fr">Se détendre</span><span class="en">Unwind</span></h3><p><span class="fr">Spa et sauna à disposition, avant ou après le jeu.</span><span class="en">Spa and sauna available, before or after play.</span></p></div>
+<div class="col"><h3><span class="fr">Découvrir</span><span class="en">Discover</span></h3><p><span class="fr">La culture locale et la cuisine de la région, à travers des visites et des repas choisis.</span><span class="en">Local culture and regional cuisine, through selected visits and meals.</span></p></div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="wrap">
+<h2><span class="fr">Pour qui</span><span class="en">Who it is for</span></h2>
+<div class="cols">
+<div class="col"><h3><span class="fr">Particuliers</span><span class="en">Individuals</span></h3><p><span class="fr">Joueurs et accompagnants, seuls, en couple, en famille ou entre amis.</span><span class="en">Players and companions, alone, as a couple, with family or friends.</span></p></div>
+<div class="col"><h3>Clubs</h3><p><span class="fr">Séjours de groupe pour une équipe, une section ou une association, sur demande.</span><span class="en">Group trips for a team, section or association, on request.</span></p></div>
+<div class="col"><h3><span class="fr">Entreprises</span><span class="en">Companies</span></h3><p><span class="fr">Séminaires et séjours d’équipe autour du pickleball, sur demande.</span><span class="en">Seminars and team trips built around pickleball, on request.</span></p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2><span class="fr">Comment ça marche</span><span class="en">How it works</span></h2>
+<ol class="steps">
+<li><span class="fr">Vous décrivez votre projet&nbsp;: destination, dates, niveau, nombre de personnes.</span><span class="en">You describe your project: destination, dates, level, number of people.</span></li>
+<li><span class="fr">Nous vous envoyons une proposition de séjour.</span><span class="en">We send you a proposed stay.</span></li>
+<li><span class="fr">La Fabrique d’aventures, agence de voyages, confirme et vend le séjour.</span><span class="en">La Fabrique d’aventures, a travel agency, confirms and sells the stay.</span></li>
+<li><span class="fr">Vous jouez, vous vous détendez, vous découvrez.</span><span class="en">You play, unwind and discover.</span></li>
+</ol>
+</div>
+</section>
+
+<section id="sejours" class="alt">
+<div class="wrap">
+<h2><span class="fr">Séjours par destination</span><span class="en">Trips by destination</span></h2>
+<p class="lead"><span class="fr">Les premiers séjours sont en préparation, pays par pays. Indiquez la destination qui vous intéresse dans votre demande de devis.</span><span class="en">The first stays are being prepared, country by country. Tell us which destination interests you when you request a quote.</span></p>
+<ul class="ctrys">
+<li id="france">France</li>
+<li id="espagne"><span class="fr">Espagne</span><span class="en">Spain</span></li>
+<li id="portugal">Portugal</li>
+<li id="italie"><span class="fr">Italie</span><span class="en">Italy</span></li>
+<li id="angleterre"><span class="fr">Angleterre</span><span class="en">England</span></li>
+<li><span class="fr">D’autres pays à venir</span><span class="en">More countries to come</span></li>
+</ul>
+</div>
+</section>
+
+<section id="accompagnants" class="dark">
+<div class="wrap">
+<h2><span class="fr">Un programme pour ceux qui ne jouent pas</span><span class="en">A programme for those who don’t play</span></h2>
+<p><span class="fr">Chaque séjour prévoit des journées sans pickleball&nbsp;: spa, sauna, visites et repas à la découverte de la région.</span><span class="en">Each stay includes days without pickleball: spa, sauna, visits and meals to discover the region.</span></p>
+<p><span class="fr">Venez en couple, en famille ou entre amis, sans que personne ait à renoncer à son séjour.</span><span class="en">Come as a couple, as a family or with friends, without anyone having to give up their own stay.</span></p>
+</div>
+</section>
+
+<section id="entreprises" class="txt">
+<div class="wrap">
+<h2><span class="fr">Entreprises</span><span class="en">Companies</span></h2>
+<p><span class="fr">Séminaires, séjours d’équipe et événements clients autour du pickleball, un sport facile à apprendre qui réunit des niveaux différents. Programme et devis sur demande.</span><span class="en">Seminars, team trips and client events built around pickleball, a sport that is easy to learn and brings different levels together. Programme and quote on request.</span></p>
+</div>
+</section>
+
+<section id="aventures" class="txt alt">
+<div class="wrap">
+<h2><span class="fr">Aventures</span><span class="en">Adventures</span></h2>
+<p><span class="fr">Des séjours qui associent le pickleball à une expérience de découverte (nature, mer ou montagne, selon la destination). Les programmes sont en préparation.</span><span class="en">Trips that combine pickleball with a discovery experience (nature, sea or mountains, depending on the destination). Programmes are in preparation.</span></p>
+</div>
+</section>
+
+<section id="surmesure" class="txt">
+<div class="wrap">
+<h2><span class="fr">Sur mesure</span><span class="en">Tailor-made</span></h2>
+<p><span class="fr">Destination, dates, niveau de jeu, taille du groupe, budget&nbsp;: indiquez-nous votre projet et nous construisons le séjour avec vous.</span><span class="en">Destination, dates, playing level, group size, budget: tell us about your project and we will build the trip with you.</span></p>
+</div>
+</section>
+
+<section id="apropos" class="txt alt">
+<div class="wrap">
+<h2><span class="fr">Qui sommes-nous</span><span class="en">Who we are</span></h2>
+<p><span class="fr">PickSolis a été fondé par Philippe Bru, après 41 ans de carrière internationale dont 31 à l’étranger, entre hôtellerie de luxe, négoce de vins fins et développement de franchises.</span><span class="en">PickSolis was founded by Philippe Bru, after a 41-year international career, 31 years of it abroad, in luxury hospitality, fine wine trading and franchise development.</span></p>
+<p><span class="fr">Les séjours sont vendus par La Fabrique d’aventures, agence de voyages à Balma (Haute-Garonne). PickSolis les présente et accompagne les clients dans leur choix.</span><span class="en">Stays are sold by La Fabrique d’aventures, a travel agency in Balma (Haute-Garonne, France). PickSolis presents them and helps guests choose.</span></p>
+</div>
+</section>
+
+<section id="engagement" class="txt">
+<div class="wrap">
+<h2><span class="fr">Engagement pour les enfants</span><span class="en">Commitment to children</span></h2>
+<p><span class="fr">À Hong Kong, Philippe Bru a fondé deux associations, Football for Life et Cooking for Life. À Toulouse, PickSolis souhaite développer des actions de sport pour des enfants. Les modalités seront précisées sur cette page.</span><span class="en">In Hong Kong, Philippe Bru founded two associations, Football for Life and Cooking for Life. In Toulouse, PickSolis aims to develop sports activities for children. The details will be published on this page.</span></p>
+</div>
+</section>
+
+<section id="goodies" class="alt">
+<div class="wrap">
+<h2>Goodies</h2>
+<p class="lead"><span class="fr">Une collection aux couleurs de PickSolis est en préparation&nbsp;: casquette, polo et sac de voyage, en bleu marine et or. Les visuels sont des maquettes&nbsp;; ces articles ne sont pas encore en vente.</span><span class="en">A PickSolis collection is in preparation: cap, polo and travel bag, in navy and gold. The visuals are mock-ups; these items are not yet on sale.</span></p>
+<div class="items">
+<div class="item"><img src="casquette.jpg" alt="Casquette bleu marine avec le logo PickSolis brodé en or" width="1376" height="768" loading="lazy"><h3><span class="fr">Casquette</span><span class="en">Cap</span></h3><p><span class="fr">Bleu marine, logo brodé or.</span><span class="en">Navy, gold embroidered logo.</span></p></div>
+<div class="item"><img src="polo.jpg" alt="Polo bleu marine avec le logo PickSolis brodé en or sur la poitrine" width="1376" height="768" loading="lazy"><h3>Polo</h3><p><span class="fr">Bleu marine, logo brodé or sur la poitrine.</span><span class="en">Navy, gold embroidered logo on the chest.</span></p></div>
+<div class="item"><img src="sac.jpg" alt="Sac de voyage en toile bleu marine et cuir avec le logo PickSolis en or" width="1200" height="896" loading="lazy"><h3><span class="fr">Sac de voyage</span><span class="en">Travel bag</span></h3><p><span class="fr">Toile bleu marine, finitions cuir, logo or.</span><span class="en">Navy canvas, leather trim, gold logo.</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="devis" class="contact">
+<div class="wrap">
+<h2><span class="fr">Demander un devis</span><span class="en">Request a quote</span></h2>
+<p><span class="fr">Écrivez-nous en indiquant la destination, les dates, le nombre de personnes et le niveau de jeu. Pour les clubs et les entreprises, précisez aussi la taille du groupe.</span><span class="en">Write to us with your destination, dates, number of guests and playing level. For clubs and companies, also state the group size.</span></p>
+<a class="btn" href="mailto:contact@exemple.com">contact@exemple.com</a>
+<p style="margin-top:14px;font-size:.9rem"><span class="fr">[À COMPLÉTER : adresse e-mail réelle]</span><span class="en">[TO COMPLETE: real e-mail address]</span></p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p><span class="fr">Éditeur du site&nbsp;: [À COMPLÉTER].</span><span class="en">Site publisher: [TO COMPLETE].</span></p>
+<p><span class="fr">Séjours vendus par La Fabrique d’aventures, Balma. Immatriculation Atout France n° [À COMPLÉTER]. Garantie financière&nbsp;: [À COMPLÉTER]. Assurance responsabilité civile professionnelle&nbsp;: [À COMPLÉTER].</span><span class="en">Stays sold by La Fabrique d’aventures, Balma. Atout France registration no. [TO COMPLETE]. Financial guarantee: [TO COMPLETE]. Professional liability insurance: [TO COMPLETE].</span></p>
+<p>© 2026 PickSolis</p>
+</div>
+</footer>
+
+<script>
+(function(){
+var d=document.documentElement,b=document.getElementById('lang');
+var T={fr:'PickSolis | Séjours pickleball 4★ en France et en Europe',en:'PickSolis | Pickleball trips, 4★ and above, in France and Europe'};
+function set(l){d.lang=l;b.textContent=l==='fr'?'EN':'FR';b.setAttribute('aria-label',l==='fr'?'Switch to English':'Passer en français');document.title=T[l];}
+if(!/^fr/i.test(navigator.language||'fr')){set('en');}
+b.addEventListener('click',function(){set(d.lang==='fr'?'en':'fr');});
+var hv=document.getElementById('hv');
+if(hv){hv.querySelector('source').addEventListener('error',function(){hv.style.display='none';});
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){hv.removeAttribute('autoplay');hv.pause();}}
+var subs=document.querySelectorAll('.sub');
+function closeAll(except){subs.forEach(function(s){if(s!==except){s.classList.remove('open');s.firstElementChild.setAttribute('aria-expanded','false');}});}
+subs.forEach(function(s){
+var t=s.firstElementChild;
+t.addEventListener('click',function(e){e.stopPropagation();var o=!s.classList.contains('open');closeAll(s);s.classList.toggle('open',o);t.setAttribute('aria-expanded',o);});
+s.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){closeAll();});});
+});
+document.addEventListener('click',function(){closeAll();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();}});
+})();
+</script>
+</body>
+</html>
